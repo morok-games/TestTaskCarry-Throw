@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3db504021e2bd6ca2586ea081ec6b128, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  carryRange: 2
+  throwForwardForce: 8
+  throwUpwardForce: 2
+  throwCooldown: 1
+  moveSpeed: 6
+  turnSpeed: 10
+  maxValidatedSpeed: 20
+  positionTolerance: 0.5
+  positionCorrectionInterval: 1
